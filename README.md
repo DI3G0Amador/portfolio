@@ -1,32 +1,26 @@
-# React + TypeScript + Vite
+# Engineering Portfolio — Diego Amador
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal software engineering and architecture portfolio built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, **TanStack Router**, and **TanStack Query**.
 
-Currently, two official plugins are available:
+## Documentation & Specs (`docs/`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Structured using Spec-Driven Architecture practices:
+- [`docs/PROJECT_MAP.md`](./docs/PROJECT_MAP.md) — File tree, routes, components, and data flow
+- [`docs/SPECS.md`](./docs/SPECS.md) — Scope, active features, and product guidelines
+- [`docs/DECISIONS.md`](./docs/DECISIONS.md) — Architecture Decision Records (ADRs)
+- [`docs/CHANGELOG.md`](./docs/CHANGELOG.md) — Chronological engineering log
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide React
+- **Routing & State:** TanStack Router, TanStack Query
+- **Code Quality:** Oxlint, TypeScript strict build (`tsc -b`)
 
-## Expanding the Oxlint configuration
+## Local Development
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+pnpm install
+pnpm dev      # Start Vite dev server
+pnpm lint     # Run oxlint
+pnpm build    # Type-check and build production bundle
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
